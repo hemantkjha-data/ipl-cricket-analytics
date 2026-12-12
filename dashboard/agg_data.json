@@ -1,0 +1,38 @@
+{
+  "wins": {
+    "Gujarat Titans": 51,
+    "Royal Challengers Bengaluru": 62,
+    "Chennai Super Kings": 68,
+    "Delhi Capitals": 51,
+    "Sunrisers Hyderabad": 44,
+    "Punjab Kings": 51,
+    "Lucknow Super Giants": 50,
+    "Rajasthan Royals": 55,
+    "Kolkata Knight Riders": 60,
+    "Mumbai Indians": 68
+  },
+  "toss_win_pct": 52.0,
+  "chase_win_pct": 51.6,
+  "top_mom": [
+    [
+      "Varun Iyer",
+      45
+    ],
+    [
+      "Karan Iyer",
+      40
+    ],
+    [
+      "Nikhil Mehta",
+      33
+    ],
+    [
+      "Aditi Patel",
+      25
+    ],
+    [
+      "Ishaan Patel",
+      25
+    ]
+  ]
+}
