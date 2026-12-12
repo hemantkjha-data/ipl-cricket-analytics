@@ -1,0 +1,561 @@
+match_id,season,date,venue,team1,team2,toss_winner,toss_decision,batting_first,chasing_team,winner,margin_type,margin_value,player_of_match
+M001,2018,2018-04-05,Jaipur,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Gujarat Titans,runs,46,Kabir Kapoor
+M002,2018,2018-04-05,Hyderabad,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,runs,65,Aditi Patel
+M003,2018,2018-04-06,Jaipur,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,runs,25,Ananya Rao
+M004,2018,2018-04-07,Ahmedabad,Mumbai Indians,Delhi Capitals,Mumbai Indians,field first,Delhi Capitals,Mumbai Indians,Delhi Capitals,runs,7,Aarav Verma
+M005,2018,2018-04-07,Ahmedabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,runs,31,Sahil Mehta
+M006,2018,2018-04-07,Jaipur,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,runs,10,Ishaan Reddy
+M007,2018,2018-04-08,Delhi,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,42,Ishaan Patel
+M008,2018,2018-04-08,Lucknow,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field first,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,runs,44,Rohan Patel
+M009,2018,2018-04-08,Kolkata,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,wickets,6,Ananya Kapoor
+M010,2018,2018-04-09,Delhi,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,runs,32,Sahil Mehta
+M011,2018,2018-04-09,Bengaluru,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,wickets,4,Nikhil Mehta
+M012,2018,2018-04-11,Chennai,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,wickets,7,Arjun Sharma
+M013,2018,2018-04-11,Mohali,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,wickets,3,Karan Iyer
+M014,2018,2018-04-11,Mohali,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat first,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,runs,36,Vihaan Kapoor
+M015,2018,2018-04-12,Kolkata,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,28,Aarav Patel
+M016,2018,2018-04-12,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,30,Varun Kapoor
+M017,2018,2018-04-13,Bengaluru,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat first,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,runs,55,Ishaan Khan
+M018,2018,2018-04-15,Lucknow,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,6,Kabir Patel
+M019,2018,2018-04-15,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,bat first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,61,Karan Iyer
+M020,2018,2018-04-15,Lucknow,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,9,Ananya Rao
+M021,2018,2018-04-15,Delhi,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field first,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,wickets,2,Ananya Sharma
+M022,2018,2018-04-15,Bengaluru,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat first,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,8,Arjun Khan
+M023,2018,2018-04-15,Mumbai,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,bat first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Sahil Rao
+M024,2018,2018-04-16,Kolkata,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,runs,19,Sahil Rao
+M025,2018,2018-04-16,Mumbai,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants,runs,29,Ishaan Patel
+M026,2018,2018-04-17,Bengaluru,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,wickets,5,Ishaan Khan
+M027,2018,2018-04-17,Mohali,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat first,Delhi Capitals,Mumbai Indians,Mumbai Indians,wickets,4,Aarav Patel
+M028,2018,2018-04-17,Delhi,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat first,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,runs,39,Varun Kapoor
+M029,2018,2018-04-18,Chennai,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,5,Aarav Khan
+M030,2018,2018-04-19,Mohali,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,wickets,1,Rohan Sharma
+M031,2018,2018-04-20,Jaipur,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,2,Rohan Sharma
+M032,2018,2018-04-20,Lucknow,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,wickets,1,Ananya Kapoor
+M033,2018,2018-04-22,Lucknow,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,8,Vihaan Kapoor
+M034,2018,2018-04-24,Hyderabad,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,6,Karan Iyer
+M035,2018,2018-04-27,Lucknow,Mumbai Indians,Punjab Kings,Punjab Kings,field first,Mumbai Indians,Punjab Kings,Punjab Kings,wickets,3,Ishaan Reddy
+M036,2018,2018-04-27,Hyderabad,Punjab Kings,Mumbai Indians,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,56,Aarav Rao
+M037,2018,2018-04-28,Ahmedabad,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,3,Karan Iyer
+M038,2018,2018-04-28,Ahmedabad,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,runs,11,Sahil Mehta
+M039,2018,2018-04-28,Delhi,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field first,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,runs,20,Vihaan Kapoor
+M040,2018,2018-04-29,Delhi,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,9,Varun Iyer
+M041,2018,2018-04-30,Lucknow,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat first,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,runs,33,Ananya Kapoor
+M042,2018,2018-04-30,Hyderabad,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field first,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,runs,47,Ishaan Patel
+M043,2018,2018-05-01,Chennai,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,field first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,4,Varun Iyer
+M044,2018,2018-05-02,Ahmedabad,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field first,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,2,Aditi Patel
+M045,2018,2018-05-03,Delhi,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,4,Rohan Patel
+M046,2018,2018-05-03,Mohali,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat first,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,3,Rohan Sharma
+M047,2018,2018-05-04,Jaipur,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,16,Varun Iyer
+M048,2018,2018-05-07,Chennai,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,runs,27,Ishaan Patel
+M049,2018,2018-05-08,Ahmedabad,Punjab Kings,Mumbai Indians,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,34,Aarav Rao
+M050,2018,2018-05-10,Mumbai,Chennai Super Kings,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Chennai Super Kings,Punjab Kings,runs,28,Aarav Rao
+M051,2018,2018-05-11,Bengaluru,Delhi Capitals,Mumbai Indians,Delhi Capitals,field first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,38,Aarav Patel
+M052,2018,2018-05-11,Lucknow,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,3,Aditi Patel
+M053,2018,2018-05-11,Bengaluru,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,runs,36,Rohan Sharma
+M054,2018,2018-05-13,Kolkata,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Mumbai Indians,Mumbai Indians,wickets,8,Aarav Patel
+M055,2018,2018-05-13,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,wickets,9,Rohan Sharma
+M056,2018,2018-05-14,Lucknow,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,runs,28,Aditi Rao
+M057,2018,2018-05-14,Mohali,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field first,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,runs,43,Arjun Sharma
+M058,2018,2018-05-15,Mumbai,Mumbai Indians,Punjab Kings,Mumbai Indians,bat first,Mumbai Indians,Punjab Kings,Punjab Kings,wickets,4,Nikhil Kapoor
+M059,2018,2018-05-17,Kolkata,Delhi Capitals,Gujarat Titans,Delhi Capitals,field first,Gujarat Titans,Delhi Capitals,Delhi Capitals,wickets,7,Arjun Verma
+M060,2018,2018-05-17,Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,runs,47,Varun Iyer
+M061,2018,2018-05-17,Lucknow,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field first,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,3,Aditi Rao
+M062,2018,2018-05-18,Bengaluru,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,37,Aarav Patel
+M063,2018,2018-05-18,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Mumbai Indians,Mumbai Indians,wickets,1,Ishaan Patel
+M064,2018,2018-05-19,Hyderabad,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,runs,17,Ishaan Patel
+M065,2018,2018-05-19,Hyderabad,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field first,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,runs,55,Ananya Kapoor
+M066,2018,2018-05-20,Delhi,Mumbai Indians,Punjab Kings,Punjab Kings,field first,Mumbai Indians,Punjab Kings,Mumbai Indians,runs,36,Ishaan Patel
+M067,2018,2018-05-22,Chennai,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field first,Delhi Capitals,Rajasthan Royals,Delhi Capitals,runs,59,Kabir Khan
+M068,2018,2018-05-23,Kolkata,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,wickets,3,Nikhil Mehta
+M069,2018,2018-05-23,Ahmedabad,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,runs,46,Sahil Rao
+M070,2018,2018-05-25,Jaipur,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,runs,44,Kabir Khan
+M071,2019,2019-04-05,Hyderabad,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,wickets,2,Arjun Verma
+M072,2019,2019-04-06,Chennai,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,field first,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,wickets,9,Kabir Sharma
+M073,2019,2019-04-07,Ahmedabad,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat first,Rajasthan Royals,Punjab Kings,Punjab Kings,wickets,3,Aarav Rao
+M074,2019,2019-04-09,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,wickets,6,Ananya Kapoor
+M075,2019,2019-04-10,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,runs,52,Aditi Patel
+M076,2019,2019-04-10,Chennai,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,wickets,3,Ishaan Reddy
+M077,2019,2019-04-11,Ahmedabad,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,runs,29,Varun Iyer
+M078,2019,2019-04-11,Kolkata,Mumbai Indians,Delhi Capitals,Delhi Capitals,field first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,27,Ishaan Rao
+M079,2019,2019-04-11,Ahmedabad,Gujarat Titans,Punjab Kings,Punjab Kings,field first,Gujarat Titans,Punjab Kings,Punjab Kings,wickets,2,Nikhil Kapoor
+M080,2019,2019-04-11,Lucknow,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat first,Mumbai Indians,Rajasthan Royals,Mumbai Indians,runs,23,Ishaan Rao
+M081,2019,2019-04-12,Hyderabad,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,2,Rohan Patel
+M082,2019,2019-04-15,Delhi,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field first,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,2,Ishaan Patel
+M083,2019,2019-04-15,Delhi,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field first,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,runs,27,Aditi Patel
+M084,2019,2019-04-15,Mumbai,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,6,Varun Kapoor
+M085,2019,2019-04-17,Chennai,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,field first,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,8,Varun Iyer
+M086,2019,2019-04-18,Lucknow,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,41,Ishaan Rao
+M087,2019,2019-04-18,Lucknow,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,8,Nikhil Mehta
+M088,2019,2019-04-18,Mumbai,Delhi Capitals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Punjab Kings,runs,59,Ishaan Reddy
+M089,2019,2019-04-19,Jaipur,Mumbai Indians,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,48,Kabir Sharma
+M090,2019,2019-04-19,Mohali,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat first,Rajasthan Royals,Mumbai Indians,Mumbai Indians,wickets,9,Ishaan Patel
+M091,2019,2019-04-19,Chennai,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,7,Aarav Rao
+M092,2019,2019-04-20,Mumbai,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,runs,28,Ishaan Iyer
+M093,2019,2019-04-20,Bengaluru,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,wickets,2,Nikhil Kapoor
+M094,2019,2019-04-21,Mumbai,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,53,Ishaan Rao
+M095,2019,2019-04-21,Chennai,Punjab Kings,Mumbai Indians,Mumbai Indians,field first,Punjab Kings,Mumbai Indians,Mumbai Indians,wickets,5,Ishaan Patel
+M096,2019,2019-04-23,Mohali,Delhi Capitals,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Delhi Capitals,Gujarat Titans,runs,25,Nikhil Mehta
+M097,2019,2019-04-24,Jaipur,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,5,Rohan Patel
+M098,2019,2019-04-25,Jaipur,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat first,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,runs,14,Ananya Kapoor
+M099,2019,2019-04-25,Jaipur,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Sahil Rao
+M100,2019,2019-04-25,Lucknow,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat first,Rajasthan Royals,Punjab Kings,Punjab Kings,wickets,7,Aarav Rao
+M101,2019,2019-04-25,Mumbai,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,runs,44,Sahil Mehta
+M102,2019,2019-04-26,Ahmedabad,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,field first,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,wickets,9,Kabir Kapoor
+M103,2019,2019-04-26,Mohali,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,60,Varun Iyer
+M104,2019,2019-04-26,Kolkata,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,runs,44,Ananya Kapoor
+M105,2019,2019-04-27,Lucknow,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,2,Kabir Patel
+M106,2019,2019-04-28,Lucknow,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,bat first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,65,Karan Iyer
+M107,2019,2019-04-29,Bengaluru,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,41,Ishaan Rao
+M108,2019,2019-04-29,Delhi,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,runs,9,Aditi Rao
+M109,2019,2019-04-30,Mohali,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat first,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,runs,42,Aditi Iyer
+M110,2019,2019-04-30,Hyderabad,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,wickets,5,Varun Kapoor
+M111,2019,2019-05-02,Mumbai,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,runs,20,Karan Iyer
+M112,2019,2019-05-03,Delhi,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,8,Ananya Kapoor
+M113,2019,2019-05-03,Jaipur,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat first,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,6,Varun Iyer
+M114,2019,2019-05-03,Jaipur,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,5,Kabir Khan
+M115,2019,2019-05-03,Mohali,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat first,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,4,Aarav Rao
+M116,2019,2019-05-04,Delhi,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,4,Arjun Sharma
+M117,2019,2019-05-05,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Mumbai Indians,Mumbai Indians,wickets,4,Aarav Patel
+M118,2019,2019-05-05,Hyderabad,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,1,Aarav Rao
+M119,2019,2019-05-08,Hyderabad,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Rajasthan Royals,Mumbai Indians,runs,45,Ishaan Rao
+M120,2019,2019-05-10,Mohali,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Lucknow Super Giants,Punjab Kings,runs,55,Kabir Sharma
+M121,2019,2019-05-10,Mohali,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Aditi Iyer
+M122,2019,2019-05-11,Chennai,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Sahil Rao
+M123,2019,2019-05-11,Kolkata,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,runs,23,Karan Iyer
+M124,2019,2019-05-12,Lucknow,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,56,Ishaan Patel
+M125,2019,2019-05-13,Delhi,Gujarat Titans,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Gujarat Titans,Gujarat Titans,wickets,8,Nikhil Mehta
+M126,2019,2019-05-13,Mumbai,Gujarat Titans,Punjab Kings,Punjab Kings,field first,Gujarat Titans,Punjab Kings,Gujarat Titans,runs,22,Ishaan Khan
+M127,2019,2019-05-13,Delhi,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field first,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,runs,64,Sahil Rao
+M128,2019,2019-05-14,Bengaluru,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,6,Aarav Khan
+M129,2019,2019-05-14,Jaipur,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,53,Rohan Sharma
+M130,2019,2019-05-14,Chennai,Punjab Kings,Chennai Super Kings,Punjab Kings,field first,Chennai Super Kings,Punjab Kings,Punjab Kings,wickets,5,Kabir Sharma
+M131,2019,2019-05-15,Mohali,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,runs,23,Aditi Rao
+M132,2019,2019-05-15,Mumbai,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,wickets,2,Ishaan Patel
+M133,2019,2019-05-16,Kolkata,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,wickets,1,Ishaan Khan
+M134,2019,2019-05-16,Delhi,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,7,Nikhil Mehta
+M135,2019,2019-05-18,Chennai,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,field first,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,wickets,9,Ishaan Patel
+M136,2019,2019-05-19,Lucknow,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field first,Kolkata Knight Riders,Punjab Kings,Punjab Kings,wickets,3,Kabir Sharma
+M137,2019,2019-05-21,Jaipur,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,runs,64,Ananya Kapoor
+M138,2019,2019-05-22,Kolkata,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Aditi Iyer
+M139,2019,2019-05-23,Mumbai,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,runs,40,Karan Iyer
+M140,2019,2019-05-24,Hyderabad,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field first,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,runs,49,Ishaan Patel
+M141,2020,2020-04-05,Jaipur,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field first,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,wickets,3,Kabir Kapoor
+M142,2020,2020-04-05,Ahmedabad,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,5,Karan Iyer
+M143,2020,2020-04-07,Jaipur,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,6,Sahil Rao
+M144,2020,2020-04-08,Jaipur,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat first,Delhi Capitals,Gujarat Titans,Gujarat Titans,wickets,5,Nikhil Mehta
+M145,2020,2020-04-08,Mohali,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,9,Arjun Khan
+M146,2020,2020-04-09,Hyderabad,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,runs,37,Aditi Iyer
+M147,2020,2020-04-09,Hyderabad,Punjab Kings,Chennai Super Kings,Punjab Kings,bat first,Punjab Kings,Chennai Super Kings,Chennai Super Kings,wickets,9,Karan Iyer
+M148,2020,2020-04-10,Ahmedabad,Punjab Kings,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Punjab Kings,Mumbai Indians,runs,24,Aarav Patel
+M149,2020,2020-04-10,Mohali,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field first,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,60,Aditi Patel
+M150,2020,2020-04-13,Chennai,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Delhi Capitals,Delhi Capitals,wickets,8,Aarav Verma
+M151,2020,2020-04-16,Bengaluru,Gujarat Titans,Chennai Super Kings,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Gujarat Titans,runs,15,Ishaan Khan
+M152,2020,2020-04-16,Delhi,Punjab Kings,Gujarat Titans,Punjab Kings,field first,Gujarat Titans,Punjab Kings,Gujarat Titans,runs,60,Kabir Kapoor
+M153,2020,2020-04-17,Hyderabad,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,runs,16,Kabir Sharma
+M154,2020,2020-04-18,Mohali,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,51,Ananya Sharma
+M155,2020,2020-04-18,Hyderabad,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,8,Arjun Khan
+M156,2020,2020-04-18,Ahmedabad,Delhi Capitals,Punjab Kings,Delhi Capitals,bat first,Delhi Capitals,Punjab Kings,Delhi Capitals,runs,8,Karan Iyer
+M157,2020,2020-04-18,Lucknow,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,wickets,9,Karan Iyer
+M158,2020,2020-04-19,Chennai,Punjab Kings,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Punjab Kings,Mumbai Indians,runs,23,Ananya Sharma
+M159,2020,2020-04-19,Lucknow,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field first,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,wickets,4,Ananya Kapoor
+M160,2020,2020-04-20,Jaipur,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,runs,55,Sahil Khan
+M161,2020,2020-04-20,Lucknow,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,wickets,4,Ishaan Rao
+M162,2020,2020-04-21,Lucknow,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,8,Kabir Patel
+M163,2020,2020-04-21,Jaipur,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,28,Arjun Patel
+M164,2020,2020-04-22,Bengaluru,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,wickets,4,Varun Iyer
+M165,2020,2020-04-24,Ahmedabad,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,9,Aditi Iyer
+M166,2020,2020-04-25,Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat first,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,runs,8,Varun Iyer
+M167,2020,2020-04-25,Mohali,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field first,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,wickets,2,Karan Iyer
+M168,2020,2020-04-25,Lucknow,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,field first,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,6,Aditi Patel
+M169,2020,2020-04-26,Kolkata,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat first,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,8,Aarav Rao
+M170,2020,2020-04-27,Lucknow,Punjab Kings,Mumbai Indians,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,40,Nikhil Kapoor
+M171,2020,2020-04-29,Chennai,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field first,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,6,Arjun Sharma
+M172,2020,2020-04-29,Mohali,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Mumbai Indians,Mumbai Indians,wickets,8,Ishaan Patel
+M173,2020,2020-04-29,Mohali,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field first,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,runs,6,Aarav Khan
+M174,2020,2020-04-30,Chennai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,18,Ishaan Rao
+M175,2020,2020-04-30,Chennai,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Punjab Kings,Chennai Super Kings,runs,60,Varun Kapoor
+M176,2020,2020-04-30,Lucknow,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,42,Rohan Sharma
+M177,2020,2020-05-01,Ahmedabad,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field first,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,wickets,3,Arjun Verma
+M178,2020,2020-05-02,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field first,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,9,Varun Iyer
+M179,2020,2020-05-02,Mohali,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,field first,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,wickets,6,Ishaan Khan
+M180,2020,2020-05-02,Ahmedabad,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,1,Kabir Patel
+M181,2020,2020-05-04,Delhi,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,field first,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,12,Sahil Khan
+M182,2020,2020-05-05,Hyderabad,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field first,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,wickets,3,Ishaan Iyer
+M183,2020,2020-05-05,Hyderabad,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,15,Varun Iyer
+M184,2020,2020-05-05,Hyderabad,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field first,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,runs,64,Aarav Verma
+M185,2020,2020-05-06,Chennai,Rajasthan Royals,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Rajasthan Royals,Gujarat Titans,runs,12,Ishaan Khan
+M186,2020,2020-05-06,Ahmedabad,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,27,Nikhil Mehta
+M187,2020,2020-05-07,Mohali,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,runs,58,Ananya Rao
+M188,2020,2020-05-07,Ahmedabad,Rajasthan Royals,Punjab Kings,Punjab Kings,field first,Rajasthan Royals,Punjab Kings,Punjab Kings,wickets,6,Nikhil Kapoor
+M189,2020,2020-05-09,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,runs,49,Sahil Mehta
+M190,2020,2020-05-09,Delhi,Delhi Capitals,Punjab Kings,Delhi Capitals,field first,Punjab Kings,Delhi Capitals,Delhi Capitals,wickets,7,Arjun Verma
+M191,2020,2020-05-10,Lucknow,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,5,Ananya Kapoor
+M192,2020,2020-05-12,Ahmedabad,Gujarat Titans,Delhi Capitals,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Gujarat Titans,wickets,3,Ishaan Khan
+M193,2020,2020-05-13,Hyderabad,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field first,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,28,Aditi Patel
+M194,2020,2020-05-13,Hyderabad,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat first,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,wickets,6,Vihaan Kapoor
+M195,2020,2020-05-14,Hyderabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,wickets,2,Ishaan Khan
+M196,2020,2020-05-14,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,3,Varun Kapoor
+M197,2020,2020-05-15,Jaipur,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field first,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,wickets,6,Kabir Sharma
+M198,2020,2020-05-16,Hyderabad,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,2,Aarav Khan
+M199,2020,2020-05-18,Chennai,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,45,Ishaan Khan
+M200,2020,2020-05-18,Mohali,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,runs,34,Aditi Patel
+M201,2020,2020-05-18,Ahmedabad,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,2,Rohan Patel
+M202,2020,2020-05-19,Lucknow,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,36,Aditi Rao
+M203,2020,2020-05-19,Ahmedabad,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field first,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,wickets,7,Varun Iyer
+M204,2020,2020-05-20,Mohali,Gujarat Titans,Delhi Capitals,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Gujarat Titans,wickets,1,Arjun Patel
+M205,2020,2020-05-21,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,1,Aditi Patel
+M206,2020,2020-05-22,Chennai,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat first,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,6,Aditi Rao
+M207,2020,2020-05-24,Ahmedabad,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,runs,38,Aditi Rao
+M208,2020,2020-05-24,Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,field first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,8,Aditi Patel
+M209,2020,2020-05-25,Mumbai,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field first,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,runs,42,Varun Iyer
+M210,2020,2020-05-25,Hyderabad,Mumbai Indians,Punjab Kings,Punjab Kings,field first,Mumbai Indians,Punjab Kings,Punjab Kings,wickets,6,Kabir Sharma
+M211,2021,2021-04-05,Kolkata,Punjab Kings,Rajasthan Royals,Punjab Kings,bat first,Punjab Kings,Rajasthan Royals,Rajasthan Royals,wickets,8,Nikhil Mehta
+M212,2021,2021-04-05,Jaipur,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,7,Ananya Kapoor
+M213,2021,2021-04-05,Mumbai,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,wickets,9,Nikhil Kapoor
+M214,2021,2021-04-06,Delhi,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,field first,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,7,Sahil Mehta
+M215,2021,2021-04-08,Ahmedabad,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,runs,64,Aarav Khan
+M216,2021,2021-04-09,Delhi,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field first,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,runs,34,Varun Iyer
+M217,2021,2021-04-09,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field first,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,5,Arjun Khan
+M218,2021,2021-04-10,Bengaluru,Mumbai Indians,Delhi Capitals,Mumbai Indians,field first,Delhi Capitals,Mumbai Indians,Mumbai Indians,wickets,6,Ananya Sharma
+M219,2021,2021-04-10,Chennai,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,wickets,8,Ishaan Iyer
+M220,2021,2021-04-10,Delhi,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,runs,14,Nikhil Mehta
+M221,2021,2021-04-11,Ahmedabad,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,runs,58,Ananya Sharma
+M222,2021,2021-04-12,Lucknow,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field first,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,wickets,3,Karan Iyer
+M223,2021,2021-04-12,Ahmedabad,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Delhi Capitals,Delhi Capitals,wickets,6,Karan Iyer
+M224,2021,2021-04-12,Jaipur,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,runs,27,Karan Iyer
+M225,2021,2021-04-12,Mumbai,Delhi Capitals,Punjab Kings,Delhi Capitals,field first,Punjab Kings,Delhi Capitals,Delhi Capitals,wickets,3,Karan Iyer
+M226,2021,2021-04-16,Chennai,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,runs,61,Ananya Sharma
+M227,2021,2021-04-17,Bengaluru,Gujarat Titans,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Gujarat Titans,Gujarat Titans,wickets,4,Arjun Patel
+M228,2021,2021-04-17,Hyderabad,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,9,Nikhil Mehta
+M229,2021,2021-04-17,Mohali,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,50,Varun Iyer
+M230,2021,2021-04-19,Ahmedabad,Gujarat Titans,Delhi Capitals,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Delhi Capitals,runs,18,Kabir Khan
+M231,2021,2021-04-19,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Aditi Iyer
+M232,2021,2021-04-19,Jaipur,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,52,Aditi Patel
+M233,2021,2021-04-20,Lucknow,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Delhi Capitals,wickets,5,Karan Iyer
+M234,2021,2021-04-22,Hyderabad,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,runs,9,Aarav Verma
+M235,2021,2021-04-22,Delhi,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,7,Sahil Rao
+M236,2021,2021-04-22,Hyderabad,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,24,Aditi Patel
+M237,2021,2021-04-23,Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,runs,42,Varun Iyer
+M238,2021,2021-04-25,Ahmedabad,Delhi Capitals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Punjab Kings,runs,5,Ishaan Reddy
+M239,2021,2021-04-25,Chennai,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,field first,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,runs,65,Aditi Rao
+M240,2021,2021-04-26,Chennai,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat first,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,8,Aditi Rao
+M241,2021,2021-04-27,Hyderabad,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,runs,9,Varun Iyer
+M242,2021,2021-04-28,Mohali,Delhi Capitals,Gujarat Titans,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Delhi Capitals,runs,17,Arjun Verma
+M243,2021,2021-04-29,Lucknow,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,6,Varun Iyer
+M244,2021,2021-04-30,Lucknow,Mumbai Indians,Punjab Kings,Mumbai Indians,field first,Punjab Kings,Mumbai Indians,Mumbai Indians,wickets,5,Ananya Sharma
+M245,2021,2021-04-30,Mohali,Delhi Capitals,Punjab Kings,Delhi Capitals,field first,Punjab Kings,Delhi Capitals,Delhi Capitals,wickets,9,Arjun Verma
+M246,2021,2021-04-30,Lucknow,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field first,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,runs,59,Arjun Khan
+M247,2021,2021-04-30,Mumbai,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Delhi Capitals,Delhi Capitals,wickets,3,Kabir Khan
+M248,2021,2021-05-02,Kolkata,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field first,Punjab Kings,Rajasthan Royals,Punjab Kings,runs,38,Aarav Rao
+M249,2021,2021-05-03,Hyderabad,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field first,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,runs,39,Sahil Rao
+M250,2021,2021-05-04,Jaipur,Gujarat Titans,Mumbai Indians,Mumbai Indians,field first,Gujarat Titans,Mumbai Indians,Gujarat Titans,runs,41,Arjun Patel
+M251,2021,2021-05-04,Delhi,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,6,Nikhil Mehta
+M252,2021,2021-05-05,Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,5,Aditi Rao
+M253,2021,2021-05-05,Kolkata,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field first,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,runs,27,Vihaan Kapoor
+M254,2021,2021-05-06,Mohali,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,wickets,3,Karan Iyer
+M255,2021,2021-05-07,Kolkata,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,9,Nikhil Mehta
+M256,2021,2021-05-08,Delhi,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field first,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,wickets,5,Ananya Kapoor
+M257,2021,2021-05-08,Lucknow,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,3,Sahil Khan
+M258,2021,2021-05-09,Ahmedabad,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,3,Ishaan Rao
+M259,2021,2021-05-10,Bengaluru,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field first,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,runs,13,Ishaan Rao
+M260,2021,2021-05-10,Kolkata,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,58,Aarav Rao
+M261,2021,2021-05-10,Bengaluru,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,3,Aarav Verma
+M262,2021,2021-05-10,Jaipur,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field first,Punjab Kings,Rajasthan Royals,Rajasthan Royals,wickets,9,Nikhil Mehta
+M263,2021,2021-05-11,Kolkata,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field first,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,1,Aarav Rao
+M264,2021,2021-05-12,Hyderabad,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field first,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,wickets,9,Arjun Sharma
+M265,2021,2021-05-13,Ahmedabad,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,runs,13,Aarav Patel
+M266,2021,2021-05-13,Jaipur,Gujarat Titans,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Gujarat Titans,Delhi Capitals,runs,23,Karan Iyer
+M267,2021,2021-05-14,Ahmedabad,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,field first,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Aditi Iyer
+M268,2021,2021-05-17,Hyderabad,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field first,Chennai Super Kings,Mumbai Indians,Mumbai Indians,wickets,5,Ananya Sharma
+M269,2021,2021-05-17,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,runs,30,Aarav Patel
+M270,2021,2021-05-18,Chennai,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field first,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,6,Arjun Sharma
+M271,2021,2021-05-18,Delhi,Mumbai Indians,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Mumbai Indians,wickets,6,Ananya Sharma
+M272,2021,2021-05-19,Hyderabad,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field first,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,runs,30,Aditi Rao
+M273,2021,2021-05-19,Delhi,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Delhi Capitals,runs,65,Kabir Khan
+M274,2021,2021-05-19,Jaipur,Mumbai Indians,Gujarat Titans,Mumbai Indians,field first,Gujarat Titans,Mumbai Indians,Gujarat Titans,runs,58,Kabir Kapoor
+M275,2021,2021-05-20,Lucknow,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,5,Kabir Patel
+M276,2021,2021-05-20,Lucknow,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field first,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,runs,51,Nikhil Mehta
+M277,2021,2021-05-21,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,wickets,1,Karan Iyer
+M278,2021,2021-05-22,Kolkata,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field first,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,runs,48,Rohan Patel
+M279,2021,2021-05-25,Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,22,Rohan Sharma
+M280,2021,2021-05-25,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field first,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,runs,62,Nikhil Mehta
+M281,2022,2022-04-05,Lucknow,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field first,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,wickets,1,Kabir Khan
+M282,2022,2022-04-05,Kolkata,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field first,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,runs,23,Sahil Mehta
+M283,2022,2022-04-06,Kolkata,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,30,Varun Iyer
+M284,2022,2022-04-07,Hyderabad,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,runs,60,Aditi Patel
+M285,2022,2022-04-07,Mohali,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field first,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,wickets,5,Arjun Verma
+M286,2022,2022-04-09,Hyderabad,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat first,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,runs,32,Vihaan Kapoor
+M287,2022,2022-04-11,Chennai,Gujarat Titans,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Gujarat Titans,Punjab Kings,runs,29,Aarav Rao
+M288,2022,2022-04-11,Jaipur,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,wickets,6,Karan Iyer
+M289,2022,2022-04-12,Chennai,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat first,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,runs,35,Ananya Sharma
+M290,2022,2022-04-12,Lucknow,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat first,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,3,Aditi Rao
+M291,2022,2022-04-12,Hyderabad,Gujarat Titans,Chennai Super Kings,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Gujarat Titans,runs,19,Kabir Kapoor
+M292,2022,2022-04-12,Jaipur,Rajasthan Royals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Rajasthan Royals,Rajasthan Royals,wickets,4,Rohan Patel
+M293,2022,2022-04-13,Mohali,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,24,Karan Iyer
+M294,2022,2022-04-14,Delhi,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,15,Ananya Sharma
+M295,2022,2022-04-16,Chennai,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field first,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,runs,19,Nikhil Mehta
+M296,2022,2022-04-16,Delhi,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field first,Mumbai Indians,Rajasthan Royals,Mumbai Indians,runs,61,Ishaan Rao
+M297,2022,2022-04-16,Jaipur,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field first,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Sahil Rao
+M298,2022,2022-04-17,Mumbai,Punjab Kings,Gujarat Titans,Punjab Kings,field first,Gujarat Titans,Punjab Kings,Gujarat Titans,runs,57,Ishaan Khan
+M299,2022,2022-04-17,Kolkata,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,wickets,2,Kabir Sharma
+M300,2022,2022-04-18,Hyderabad,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,runs,19,Arjun Patel
+M301,2022,2022-04-19,Jaipur,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,wickets,4,Varun Iyer
+M302,2022,2022-04-20,Mohali,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Punjab Kings,Chennai Super Kings,runs,19,Ananya Rao
+M303,2022,2022-04-21,Ahmedabad,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,7,Varun Iyer
+M304,2022,2022-04-22,Kolkata,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,9,Sahil Rao
+M305,2022,2022-04-22,Mohali,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field first,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,runs,38,Aditi Patel
+M306,2022,2022-04-23,Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,field first,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,runs,47,Sahil Mehta
+M307,2022,2022-04-25,Hyderabad,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,2,Rohan Patel
+M308,2022,2022-04-26,Ahmedabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,wickets,1,Vihaan Kapoor
+M309,2022,2022-04-26,Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,runs,22,Karan Iyer
+M310,2022,2022-04-27,Bengaluru,Punjab Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Punjab Kings,Punjab Kings,wickets,3,Nikhil Kapoor
+M311,2022,2022-04-27,Kolkata,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field first,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,runs,35,Nikhil Mehta
+M312,2022,2022-04-30,Lucknow,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,57,Ishaan Patel
+M313,2022,2022-04-30,Jaipur,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat first,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,wickets,2,Varun Iyer
+M314,2022,2022-05-01,Bengaluru,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat first,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,wickets,8,Varun Kapoor
+M315,2022,2022-05-03,Lucknow,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,2,Aarav Verma
+M316,2022,2022-05-03,Lucknow,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,6,Kabir Khan
+M317,2022,2022-05-03,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,6,Aditi Patel
+M318,2022,2022-05-03,Delhi,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,runs,56,Rohan Sharma
+M319,2022,2022-05-04,Mohali,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,wickets,8,Varun Iyer
+M320,2022,2022-05-05,Lucknow,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field first,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,wickets,1,Varun Iyer
+M321,2022,2022-05-06,Mohali,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat first,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,wickets,4,Varun Iyer
+M322,2022,2022-05-07,Ahmedabad,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,runs,60,Aarav Rao
+M323,2022,2022-05-07,Kolkata,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,runs,64,Sahil Khan
+M324,2022,2022-05-07,Lucknow,Rajasthan Royals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Rajasthan Royals,Rajasthan Royals,wickets,6,Aarav Khan
+M325,2022,2022-05-08,Ahmedabad,Punjab Kings,Rajasthan Royals,Punjab Kings,field first,Rajasthan Royals,Punjab Kings,Rajasthan Royals,runs,49,Vihaan Kapoor
+M326,2022,2022-05-09,Lucknow,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field first,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,1,Ishaan Iyer
+M327,2022,2022-05-11,Hyderabad,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,3,Aarav Khan
+M328,2022,2022-05-12,Lucknow,Punjab Kings,Delhi Capitals,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Delhi Capitals,wickets,2,Karan Iyer
+M329,2022,2022-05-13,Delhi,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field first,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,runs,9,Aditi Rao
+M330,2022,2022-05-14,Lucknow,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Delhi Capitals,wickets,4,Aarav Verma
+M331,2022,2022-05-14,Mumbai,Punjab Kings,Delhi Capitals,Delhi Capitals,field first,Punjab Kings,Delhi Capitals,Delhi Capitals,wickets,7,Kabir Khan
+M332,2022,2022-05-14,Mumbai,Rajasthan Royals,Punjab Kings,Punjab Kings,field first,Rajasthan Royals,Punjab Kings,Punjab Kings,wickets,8,Kabir Sharma
+M333,2022,2022-05-14,Delhi,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,7,Aarav Khan
+M334,2022,2022-05-15,Bengaluru,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,10,Ishaan Patel
+M335,2022,2022-05-17,Mohali,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,bat first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,6,Varun Iyer
+M336,2022,2022-05-17,Bengaluru,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,26,Varun Iyer
+M337,2022,2022-05-20,Bengaluru,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field first,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,runs,29,Kabir Khan
+M338,2022,2022-05-21,Kolkata,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,6,Rohan Patel
+M339,2022,2022-05-21,Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,field first,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,runs,36,Sahil Mehta
+M340,2022,2022-05-22,Delhi,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,wickets,2,Varun Kapoor
+M341,2022,2022-05-22,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field first,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,wickets,9,Karan Iyer
+M342,2022,2022-05-22,Lucknow,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,9,Varun Iyer
+M343,2022,2022-05-22,Mohali,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Sahil Rao
+M344,2022,2022-05-22,Hyderabad,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field first,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,wickets,1,Ananya Kapoor
+M345,2022,2022-05-22,Ahmedabad,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,3,Aarav Patel
+M346,2022,2022-05-22,Chennai,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,bat first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,58,Varun Kapoor
+M347,2022,2022-05-23,Ahmedabad,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,wickets,9,Varun Kapoor
+M348,2022,2022-05-23,Chennai,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,runs,65,Varun Iyer
+M349,2022,2022-05-25,Ahmedabad,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,wickets,3,Kabir Sharma
+M350,2022,2022-05-25,Ahmedabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,52,Rohan Sharma
+M351,2023,2023-04-05,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,4,Kabir Patel
+M352,2023,2023-04-05,Chennai,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,14,Ananya Sharma
+M353,2023,2023-04-05,Delhi,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,runs,60,Nikhil Mehta
+M354,2023,2023-04-06,Bengaluru,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field first,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,runs,36,Sahil Mehta
+M355,2023,2023-04-06,Ahmedabad,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,wickets,7,Arjun Sharma
+M356,2023,2023-04-06,Delhi,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,runs,32,Arjun Khan
+M357,2023,2023-04-07,Ahmedabad,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,bat first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,21,Karan Iyer
+M358,2023,2023-04-08,Ahmedabad,Punjab Kings,Mumbai Indians,Mumbai Indians,field first,Punjab Kings,Mumbai Indians,Mumbai Indians,wickets,8,Ishaan Rao
+M359,2023,2023-04-10,Ahmedabad,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,wickets,9,Kabir Khan
+M360,2023,2023-04-10,Delhi,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,wickets,5,Varun Iyer
+M361,2023,2023-04-11,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,runs,62,Aarav Rao
+M362,2023,2023-04-12,Kolkata,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,7,Ananya Sharma
+M363,2023,2023-04-12,Lucknow,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,3,Arjun Khan
+M364,2023,2023-04-14,Bengaluru,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,35,Ishaan Patel
+M365,2023,2023-04-16,Mohali,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,3,Aditi Patel
+M366,2023,2023-04-16,Kolkata,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,3,Varun Kapoor
+M367,2023,2023-04-17,Delhi,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,wickets,7,Varun Iyer
+M368,2023,2023-04-17,Lucknow,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,wickets,5,Karan Iyer
+M369,2023,2023-04-17,Delhi,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,wickets,9,Kabir Sharma
+M370,2023,2023-04-18,Mumbai,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,runs,29,Sahil Mehta
+M371,2023,2023-04-19,Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field first,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,runs,40,Sahil Khan
+M372,2023,2023-04-19,Hyderabad,Delhi Capitals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Punjab Kings,runs,14,Kabir Sharma
+M373,2023,2023-04-20,Mohali,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Gujarat Titans,runs,32,Kabir Kapoor
+M374,2023,2023-04-22,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,38,Aarav Patel
+M375,2023,2023-04-22,Kolkata,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat first,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,runs,15,Ishaan Reddy
+M376,2023,2023-04-22,Bengaluru,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,1,Ananya Sharma
+M377,2023,2023-04-22,Delhi,Mumbai Indians,Punjab Kings,Mumbai Indians,bat first,Mumbai Indians,Punjab Kings,Mumbai Indians,runs,62,Aarav Patel
+M378,2023,2023-04-22,Lucknow,Punjab Kings,Gujarat Titans,Punjab Kings,field first,Gujarat Titans,Punjab Kings,Punjab Kings,wickets,1,Nikhil Kapoor
+M379,2023,2023-04-23,Kolkata,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Punjab Kings,Punjab Kings,wickets,7,Ishaan Reddy
+M380,2023,2023-04-25,Hyderabad,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Punjab Kings,Punjab Kings,wickets,9,Ishaan Reddy
+M381,2023,2023-04-27,Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,field first,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,runs,60,Arjun Sharma
+M382,2023,2023-04-27,Bengaluru,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat first,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,runs,44,Nikhil Mehta
+M383,2023,2023-04-28,Jaipur,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,wickets,1,Ishaan Iyer
+M384,2023,2023-04-29,Lucknow,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,18,Rohan Sharma
+M385,2023,2023-05-01,Hyderabad,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field first,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,runs,8,Varun Kapoor
+M386,2023,2023-05-01,Mumbai,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,7,Vihaan Kapoor
+M387,2023,2023-05-01,Chennai,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,runs,51,Aditi Iyer
+M388,2023,2023-05-02,Jaipur,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field first,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,wickets,1,Ishaan Iyer
+M389,2023,2023-05-04,Hyderabad,Mumbai Indians,Delhi Capitals,Delhi Capitals,field first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,65,Ishaan Rao
+M390,2023,2023-05-05,Hyderabad,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,runs,23,Varun Iyer
+M391,2023,2023-05-06,Ahmedabad,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,1,Aditi Rao
+M392,2023,2023-05-06,Lucknow,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field first,Punjab Kings,Chennai Super Kings,Punjab Kings,runs,65,Kabir Sharma
+M393,2023,2023-05-08,Chennai,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,runs,27,Ishaan Iyer
+M394,2023,2023-05-08,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,20,Karan Iyer
+M395,2023,2023-05-09,Delhi,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field first,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,wickets,7,Ishaan Patel
+M396,2023,2023-05-09,Kolkata,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,runs,52,Ishaan Reddy
+M397,2023,2023-05-10,Mohali,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants,bat first,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants,runs,58,Varun Iyer
+M398,2023,2023-05-10,Lucknow,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field first,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,wickets,7,Nikhil Mehta
+M399,2023,2023-05-11,Kolkata,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat first,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,runs,5,Karan Iyer
+M400,2023,2023-05-11,Delhi,Punjab Kings,Delhi Capitals,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Punjab Kings,runs,14,Nikhil Kapoor
+M401,2023,2023-05-12,Mumbai,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Gujarat Titans,Gujarat Titans,wickets,4,Nikhil Mehta
+M402,2023,2023-05-12,Jaipur,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Chennai Super Kings,Mumbai Indians,runs,5,Ishaan Patel
+M403,2023,2023-05-12,Mohali,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,9,Vihaan Kapoor
+M404,2023,2023-05-12,Lucknow,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field first,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,7,Arjun Khan
+M405,2023,2023-05-13,Delhi,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,3,Nikhil Mehta
+M406,2023,2023-05-13,Lucknow,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,10,Arjun Patel
+M407,2023,2023-05-15,Lucknow,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat first,Mumbai Indians,Rajasthan Royals,Mumbai Indians,runs,43,Aarav Patel
+M408,2023,2023-05-15,Mohali,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat first,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,wickets,5,Nikhil Mehta
+M409,2023,2023-05-16,Hyderabad,Punjab Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Punjab Kings,Punjab Kings,wickets,4,Ishaan Reddy
+M410,2023,2023-05-17,Mohali,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,65,Kabir Patel
+M411,2023,2023-05-17,Ahmedabad,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field first,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,runs,39,Aarav Khan
+M412,2023,2023-05-17,Lucknow,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat first,Delhi Capitals,Mumbai Indians,Delhi Capitals,runs,64,Karan Iyer
+M413,2023,2023-05-18,Ahmedabad,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat first,Chennai Super Kings,Mumbai Indians,Mumbai Indians,wickets,3,Ishaan Patel
+M414,2023,2023-05-19,Delhi,Mumbai Indians,Punjab Kings,Mumbai Indians,bat first,Mumbai Indians,Punjab Kings,Mumbai Indians,runs,54,Ishaan Patel
+M415,2023,2023-05-20,Jaipur,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,runs,50,Sahil Mehta
+M416,2023,2023-05-22,Chennai,Gujarat Titans,Rajasthan Royals,Gujarat Titans,bat first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,6,Rohan Patel
+M417,2023,2023-05-23,Jaipur,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,25,Aditi Iyer
+M418,2023,2023-05-23,Jaipur,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field first,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,runs,64,Sahil Mehta
+M419,2023,2023-05-24,Mohali,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,runs,40,Varun Iyer
+M420,2023,2023-05-25,Mumbai,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,runs,23,Sahil Mehta
+M421,2024,2024-04-05,Mohali,Punjab Kings,Mumbai Indians,Punjab Kings,bat first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,30,Ishaan Reddy
+M422,2024,2024-04-05,Jaipur,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,runs,38,Kabir Patel
+M423,2024,2024-04-08,Delhi,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,wickets,8,Varun Kapoor
+M424,2024,2024-04-10,Delhi,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field first,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,wickets,5,Karan Iyer
+M425,2024,2024-04-10,Hyderabad,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Punjab Kings,Chennai Super Kings,runs,37,Ananya Kapoor
+M426,2024,2024-04-11,Chennai,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,wickets,6,Ishaan Khan
+M427,2024,2024-04-12,Chennai,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,runs,20,Rohan Patel
+M428,2024,2024-04-12,Delhi,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,runs,50,Varun Kapoor
+M429,2024,2024-04-12,Delhi,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field first,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,1,Arjun Khan
+M430,2024,2024-04-13,Delhi,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,wickets,8,Karan Iyer
+M431,2024,2024-04-13,Bengaluru,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field first,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,wickets,3,Ishaan Khan
+M432,2024,2024-04-14,Bengaluru,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat first,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,runs,46,Aarav Verma
+M433,2024,2024-04-15,Jaipur,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field first,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,runs,18,Varun Iyer
+M434,2024,2024-04-16,Ahmedabad,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field first,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,wickets,2,Ishaan Iyer
+M435,2024,2024-04-16,Mohali,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,wickets,7,Aarav Khan
+M436,2024,2024-04-16,Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,field first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,6,Varun Iyer
+M437,2024,2024-04-16,Kolkata,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,runs,51,Ishaan Rao
+M438,2024,2024-04-17,Kolkata,Gujarat Titans,Punjab Kings,Gujarat Titans,bat first,Gujarat Titans,Punjab Kings,Gujarat Titans,runs,14,Kabir Kapoor
+M439,2024,2024-04-17,Hyderabad,Gujarat Titans,Delhi Capitals,Delhi Capitals,field first,Gujarat Titans,Delhi Capitals,Delhi Capitals,wickets,8,Karan Iyer
+M440,2024,2024-04-18,Kolkata,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat first,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,runs,63,Varun Kapoor
+M441,2024,2024-04-18,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,9,Varun Kapoor
+M442,2024,2024-04-19,Hyderabad,Delhi Capitals,Mumbai Indians,Mumbai Indians,field first,Delhi Capitals,Mumbai Indians,Mumbai Indians,wickets,5,Ishaan Rao
+M443,2024,2024-04-20,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,wickets,2,Aarav Khan
+M444,2024,2024-04-21,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,56,Ishaan Iyer
+M445,2024,2024-04-21,Hyderabad,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field first,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,wickets,9,Varun Kapoor
+M446,2024,2024-04-21,Kolkata,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat first,Chennai Super Kings,Gujarat Titans,Gujarat Titans,wickets,6,Ishaan Khan
+M447,2024,2024-04-24,Hyderabad,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,runs,19,Aditi Patel
+M448,2024,2024-04-24,Mumbai,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field first,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,wickets,2,Varun Iyer
+M449,2024,2024-04-24,Kolkata,Punjab Kings,Mumbai Indians,Mumbai Indians,field first,Punjab Kings,Mumbai Indians,Punjab Kings,runs,33,Aarav Rao
+M450,2024,2024-04-26,Delhi,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,field first,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,wickets,3,Aditi Iyer
+M451,2024,2024-04-26,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,runs,53,Ishaan Rao
+M452,2024,2024-04-27,Ahmedabad,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,bat first,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,runs,39,Sahil Rao
+M453,2024,2024-04-27,Jaipur,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,1,Ananya Sharma
+M454,2024,2024-04-28,Delhi,Gujarat Titans,Delhi Capitals,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Gujarat Titans,wickets,4,Ishaan Khan
+M455,2024,2024-04-28,Mumbai,Gujarat Titans,Chennai Super Kings,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,2,Karan Iyer
+M456,2024,2024-04-30,Lucknow,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat first,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,wickets,6,Ishaan Rao
+M457,2024,2024-04-30,Kolkata,Punjab Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Punjab Kings,Gujarat Titans,runs,57,Nikhil Mehta
+M458,2024,2024-05-02,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,wickets,2,Rohan Sharma
+M459,2024,2024-05-03,Lucknow,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,runs,35,Rohan Patel
+M460,2024,2024-05-04,Lucknow,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field first,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,runs,35,Arjun Khan
+M461,2024,2024-05-05,Mohali,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field first,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,wickets,1,Nikhil Mehta
+M462,2024,2024-05-05,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,runs,53,Ananya Rao
+M463,2024,2024-05-06,Mohali,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,8,Arjun Khan
+M464,2024,2024-05-08,Mumbai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat first,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,wickets,7,Varun Kapoor
+M465,2024,2024-05-09,Jaipur,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat first,Mumbai Indians,Rajasthan Royals,Mumbai Indians,runs,16,Ananya Sharma
+M466,2024,2024-05-10,Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,runs,34,Varun Kapoor
+M467,2024,2024-05-10,Lucknow,Delhi Capitals,Punjab Kings,Delhi Capitals,bat first,Delhi Capitals,Punjab Kings,Punjab Kings,wickets,4,Ishaan Reddy
+M468,2024,2024-05-11,Kolkata,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,2,Aarav Rao
+M469,2024,2024-05-11,Delhi,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,bat first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,56,Nikhil Mehta
+M470,2024,2024-05-13,Lucknow,Gujarat Titans,Mumbai Indians,Mumbai Indians,field first,Gujarat Titans,Mumbai Indians,Gujarat Titans,runs,14,Nikhil Mehta
+M471,2024,2024-05-13,Ahmedabad,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field first,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,runs,30,Karan Iyer
+M472,2024,2024-05-14,Jaipur,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,runs,28,Sahil Mehta
+M473,2024,2024-05-14,Ahmedabad,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field first,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,runs,57,Ananya Sharma
+M474,2024,2024-05-15,Lucknow,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,wickets,4,Arjun Verma
+M475,2024,2024-05-15,Lucknow,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,6,Ishaan Iyer
+M476,2024,2024-05-15,Chennai,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,4,Aditi Patel
+M477,2024,2024-05-15,Hyderabad,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field first,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,runs,34,Karan Iyer
+M478,2024,2024-05-15,Bengaluru,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,6,Sahil Khan
+M479,2024,2024-05-16,Mohali,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat first,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,wickets,6,Arjun Patel
+M480,2024,2024-05-17,Bengaluru,Gujarat Titans,Mumbai Indians,Gujarat Titans,bat first,Gujarat Titans,Mumbai Indians,Mumbai Indians,wickets,6,Aarav Patel
+M481,2024,2024-05-18,Ahmedabad,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field first,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,runs,25,Ananya Sharma
+M482,2024,2024-05-19,Hyderabad,Delhi Capitals,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Delhi Capitals,Punjab Kings,runs,25,Nikhil Kapoor
+M483,2024,2024-05-20,Mumbai,Delhi Capitals,Punjab Kings,Delhi Capitals,bat first,Delhi Capitals,Punjab Kings,Punjab Kings,wickets,2,Ishaan Reddy
+M484,2024,2024-05-20,Delhi,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,runs,22,Aditi Patel
+M485,2024,2024-05-20,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,runs,10,Varun Kapoor
+M486,2024,2024-05-21,Bengaluru,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,runs,6,Ishaan Iyer
+M487,2024,2024-05-21,Bengaluru,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat first,Delhi Capitals,Mumbai Indians,Mumbai Indians,wickets,8,Aarav Patel
+M488,2024,2024-05-22,Lucknow,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat first,Rajasthan Royals,Punjab Kings,Punjab Kings,wickets,1,Ishaan Reddy
+M489,2024,2024-05-24,Bengaluru,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field first,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,wickets,8,Ishaan Khan
+M490,2024,2024-05-24,Bengaluru,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,runs,34,Varun Iyer
+M491,2025,2025-04-05,Jaipur,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,4,Aditi Patel
+M492,2025,2025-04-07,Ahmedabad,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,wickets,4,Varun Iyer
+M493,2025,2025-04-08,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians,field first,Delhi Capitals,Mumbai Indians,Delhi Capitals,runs,64,Karan Iyer
+M494,2025,2025-04-08,Mumbai,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,wickets,2,Ananya Rao
+M495,2025,2025-04-08,Mohali,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Lucknow Super Giants,Punjab Kings,runs,32,Nikhil Kapoor
+M496,2025,2025-04-09,Bengaluru,Gujarat Titans,Punjab Kings,Gujarat Titans,bat first,Gujarat Titans,Punjab Kings,Punjab Kings,wickets,7,Aarav Rao
+M497,2025,2025-04-09,Jaipur,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field first,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,wickets,6,Varun Iyer
+M498,2025,2025-04-09,Mumbai,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field first,Chennai Super Kings,Gujarat Titans,Gujarat Titans,wickets,3,Nikhil Mehta
+M499,2025,2025-04-10,Kolkata,Gujarat Titans,Delhi Capitals,Gujarat Titans,field first,Delhi Capitals,Gujarat Titans,Delhi Capitals,runs,50,Kabir Khan
+M500,2025,2025-04-11,Mohali,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,runs,7,Aditi Rao
+M501,2025,2025-04-11,Delhi,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field first,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,runs,9,Varun Kapoor
+M502,2025,2025-04-11,Ahmedabad,Punjab Kings,Chennai Super Kings,Punjab Kings,bat first,Punjab Kings,Chennai Super Kings,Chennai Super Kings,wickets,9,Karan Iyer
+M503,2025,2025-04-12,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field first,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,runs,55,Sahil Mehta
+M504,2025,2025-04-13,Ahmedabad,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field first,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,7,Rohan Sharma
+M505,2025,2025-04-13,Ahmedabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,wickets,7,Kabir Patel
+M506,2025,2025-04-14,Mohali,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,3,Aarav Khan
+M507,2025,2025-04-16,Lucknow,Punjab Kings,Gujarat Titans,Gujarat Titans,field first,Punjab Kings,Gujarat Titans,Gujarat Titans,wickets,2,Kabir Kapoor
+M508,2025,2025-04-17,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Chennai Super Kings,Delhi Capitals,runs,15,Aarav Verma
+M509,2025,2025-04-17,Mumbai,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,field first,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,runs,11,Rohan Sharma
+M510,2025,2025-04-18,Mumbai,Punjab Kings,Mumbai Indians,Punjab Kings,field first,Mumbai Indians,Punjab Kings,Punjab Kings,wickets,4,Ishaan Reddy
+M511,2025,2025-04-21,Chennai,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field first,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,runs,22,Arjun Verma
+M512,2025,2025-04-21,Mumbai,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,wickets,6,Kabir Khan
+M513,2025,2025-04-21,Bengaluru,Mumbai Indians,Punjab Kings,Mumbai Indians,field first,Punjab Kings,Mumbai Indians,Mumbai Indians,wickets,3,Ishaan Patel
+M514,2025,2025-04-22,Jaipur,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat first,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,wickets,1,Ananya Kapoor
+M515,2025,2025-04-25,Delhi,Punjab Kings,Rajasthan Royals,Punjab Kings,bat first,Punjab Kings,Rajasthan Royals,Rajasthan Royals,wickets,9,Rohan Patel
+M516,2025,2025-04-25,Bengaluru,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,9,Ishaan Khan
+M517,2025,2025-04-26,Hyderabad,Gujarat Titans,Delhi Capitals,Delhi Capitals,field first,Gujarat Titans,Delhi Capitals,Gujarat Titans,runs,7,Arjun Patel
+M518,2025,2025-04-27,Hyderabad,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,7,Aditi Patel
+M519,2025,2025-04-27,Hyderabad,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,wickets,8,Aarav Khan
+M520,2025,2025-04-27,Ahmedabad,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Aditi Iyer
+M521,2025,2025-04-27,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,runs,39,Kabir Patel
+M522,2025,2025-04-27,Chennai,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,5,Aditi Rao
+M523,2025,2025-04-28,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat first,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,runs,27,Varun Kapoor
+M524,2025,2025-04-28,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,runs,11,Aditi Patel
+M525,2025,2025-04-29,Lucknow,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat first,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,wickets,3,Vihaan Kapoor
+M526,2025,2025-04-29,Delhi,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field first,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,wickets,3,Arjun Verma
+M527,2025,2025-04-30,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field first,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,runs,8,Aditi Patel
+M528,2025,2025-04-30,Ahmedabad,Punjab Kings,Lucknow Super Giants,Punjab Kings,field first,Lucknow Super Giants,Punjab Kings,Punjab Kings,wickets,7,Aarav Rao
+M529,2025,2025-05-01,Kolkata,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,55,Varun Iyer
+M530,2025,2025-05-02,Delhi,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field first,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,runs,53,Karan Iyer
+M531,2025,2025-05-03,Lucknow,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Gujarat Titans,Mumbai Indians,runs,30,Ishaan Patel
+M532,2025,2025-05-03,Lucknow,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field first,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,runs,21,Sahil Rao
+M533,2025,2025-05-03,Kolkata,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,runs,28,Arjun Sharma
+M534,2025,2025-05-04,Jaipur,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat first,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,3,Aarav Rao
+M535,2025,2025-05-04,Lucknow,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field first,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,wickets,5,Ananya Rao
+M536,2025,2025-05-04,Mohali,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,field first,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,wickets,8,Aarav Khan
+M537,2025,2025-05-06,Kolkata,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat first,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,runs,14,Varun Kapoor
+M538,2025,2025-05-07,Lucknow,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat first,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,runs,33,Varun Kapoor
+M539,2025,2025-05-09,Mohali,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,39,Ishaan Iyer
+M540,2025,2025-05-11,Kolkata,Delhi Capitals,Mumbai Indians,Mumbai Indians,field first,Delhi Capitals,Mumbai Indians,Mumbai Indians,wickets,5,Ananya Sharma
+M541,2025,2025-05-13,Mohali,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field first,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,6,Aditi Patel
+M542,2025,2025-05-14,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field first,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,runs,29,Aditi Rao
+M543,2025,2025-05-14,Delhi,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat first,Punjab Kings,Lucknow Super Giants,Punjab Kings,runs,64,Ishaan Reddy
+M544,2025,2025-05-14,Delhi,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat first,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,wickets,4,Vihaan Kapoor
+M545,2025,2025-05-14,Mohali,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat first,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,runs,47,Nikhil Mehta
+M546,2025,2025-05-15,Ahmedabad,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat first,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,wickets,2,Sahil Rao
+M547,2025,2025-05-15,Kolkata,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field first,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,7,Varun Iyer
+M548,2025,2025-05-17,Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,bat first,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,wickets,8,Nikhil Mehta
+M549,2025,2025-05-17,Jaipur,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field first,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,wickets,5,Nikhil Mehta
+M550,2025,2025-05-17,Chennai,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field first,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,runs,13,Ishaan Iyer
+M551,2025,2025-05-19,Ahmedabad,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,runs,47,Varun Iyer
+M552,2025,2025-05-20,Hyderabad,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat first,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,wickets,1,Ishaan Patel
+M553,2025,2025-05-20,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field first,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,5,Varun Iyer
+M554,2025,2025-05-21,Kolkata,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Delhi Capitals,Mumbai Indians,runs,26,Ananya Sharma
+M555,2025,2025-05-21,Mohali,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field first,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans,runs,58,Nikhil Mehta
+M556,2025,2025-05-23,Kolkata,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field first,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,wickets,8,Aditi Rao
+M557,2025,2025-05-24,Ahmedabad,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat first,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,runs,43,Rohan Sharma
+M558,2025,2025-05-24,Mohali,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat first,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,runs,36,Ishaan Rao
+M559,2025,2025-05-24,Ahmedabad,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field first,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,wickets,5,Arjun Sharma
+M560,2025,2025-05-25,Hyderabad,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field first,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,runs,38,Sahil Mehta
